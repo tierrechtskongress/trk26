@@ -106,8 +106,23 @@
         "Begleitung und Barrierefreiheit",
         "Springer*in – wo gerade Hilfe gebraucht wird"
       ],
+      "slotsLegend": "Wann hast du Zeit?",
+      "slotsHint": "Der Kongress läuft Samstag und Sonntag von 10 bis 19 Uhr. Wähle alle Zeitfenster, die dir passen.",
+      "slotsError": "Bitte wähle mindestens ein Zeitfenster aus.",
+      "days": [
+        {
+          "label": "Samstag, 22.05.",
+          "short": "Sa",
+          "slots": ["10–12 Uhr", "12–14 Uhr", "14–16 Uhr", "16–18 Uhr", "18–19 Uhr"]
+        },
+        {
+          "label": "Sonntag, 23.05.",
+          "short": "So",
+          "slots": ["10–12 Uhr", "12–14 Uhr", "14–16 Uhr", "16–18 Uhr", "18–19 Uhr"]
+        }
+      ],
       "messageLabel": "Nachricht (optional)",
-      "messageHint": "Zum Beispiel, wann du Zeit hast oder was wir noch wissen sollten.",
+      "messageHint": "Zum Beispiel, was wir noch wissen sollten.",
       "privacyNote": "Deine Angaben werden über den Formular-Dienst Web3Forms per E-Mail an uns weitergeleitet und nur für die Koordination der Helfer*innen genutzt.",
       "submitLabel": "Absenden",
       "sendingMessage": "Wird gesendet …",

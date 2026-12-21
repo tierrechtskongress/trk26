@@ -136,6 +136,30 @@ content:
                 label: Tätigkeiten (Auswahl)
                 type: string
                 list: true
+              - name: slotsLegend
+                label: "Zeitfenster: Überschrift"
+                type: string
+              - name: slotsHint
+                label: "Zeitfenster: Hinweis"
+                type: string
+              - name: slotsError
+                label: "Zeitfenster: Fehlermeldung"
+                type: string
+              - name: days
+                label: Tage mit Zeitfenstern
+                type: object
+                list: true
+                fields:
+                  - name: label
+                    label: Tag (Überschrift)
+                    type: string
+                  - name: short
+                    label: Kürzel für die E-Mail
+                    type: string
+                  - name: slots
+                    label: Zeitfenster
+                    type: string
+                    list: true
               - name: messageLabel
                 label: "Nachricht: Feldname"
                 type: string

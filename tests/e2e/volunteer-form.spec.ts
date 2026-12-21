@@ -49,10 +49,20 @@ for (const localizedPage of localizedPages) {
       await tasks.nth(0).check();
       await tasks.nth(2).check();
       await dialog.locator('[type="submit"]').click();
+      expect(submitted, "Expected no submission without a selected time slot.").toBeNull();
+
+      const slots = dialog.locator('input[name="slots"]');
+      await slots.nth(0).check();
+      await slots.nth(6).check();
+      await dialog.locator('[type="submit"]').click();
 
       await expect(dialog.locator("[data-volunteer-status]")).toHaveAttribute("data-state", "success");
       expect(submitted).toMatchObject({ name: "Testi", email: "test@example.org" });
-      expect(submitted!.tasks.split(", ")).toHaveLength(2);
+      const groupValues = Object.entries(submitted!)
+        .filter(([key]) => !["access_key", "subject", "from_name", "name", "email", "message"].includes(key))
+        .map(([, value]) => value.split(", "));
+      expect(groupValues).toEqual([expect.any(Array), expect.any(Array)]);
+      expect(groupValues.map((values) => values.length)).toEqual([2, 2]);
       expect(submitted!.access_key).toBeTruthy();
 
       await page.keyboard.press("Escape");

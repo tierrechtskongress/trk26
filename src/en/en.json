@@ -107,8 +107,23 @@
           "Accompaniment and accessibility",
           "Floater – wherever help is needed"
         ],
+        "slotsLegend": "When are you available?",
+        "slotsHint": "The congress runs Saturday and Sunday from 10am to 7pm. Pick every time slot that works for you.",
+        "slotsError": "Please choose at least one time slot.",
+        "days": [
+          {
+            "label": "Saturday, 22 May",
+            "short": "Sat",
+            "slots": ["10am–12pm", "12–2pm", "2–4pm", "4–6pm", "6–7pm"]
+          },
+          {
+            "label": "Sunday, 23 May",
+            "short": "Sun",
+            "slots": ["10am–12pm", "12–2pm", "2–4pm", "4–6pm", "6–7pm"]
+          }
+        ],
         "messageLabel": "Message (optional)",
-        "messageHint": "For example, when you're available or anything else we should know.",
+        "messageHint": "For example, anything else we should know.",
         "privacyNote": "Your details are forwarded to us by email via the form service Web3Forms and are only used to coordinate volunteers.",
         "submitLabel": "Send",
         "sendingMessage": "Sending …",

@@ -1831,3 +1831,38 @@ details,
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.volunteer-slots__days {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.volunteer-slots__day {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.volunteer-slots__day legend {
+  margin: 0 0 0.35rem;
+  padding: 0;
+  color: var(--ink-soft);
+  font-family: var(--ui-font);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.volunteer-slots__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem 0.5rem;
+}
+
+@media (min-width: 560px) {
+  .volunteer-slots__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
