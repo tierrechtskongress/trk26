@@ -1576,8 +1576,9 @@ details,
 }
 
 /* Mitmach-Formular */
-.volunteer-cta {
-  margin: 1.2rem 0 0;
+.volunteer-cta,
+.scrolly-step-card .volunteer-cta {
+  margin: 1.75rem 0 0;
 }
 
 .volunteer-open,
@@ -1588,7 +1589,7 @@ details,
   min-height: 2.75rem;
   padding: 0.8rem 1.4rem;
   border: 0;
-  border-radius: 0;
+  border-radius: 999px;
   background: var(--rust);
   color: #fff;
   font-family: var(--ui-font);
