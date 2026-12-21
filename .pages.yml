@@ -97,6 +97,72 @@ content:
               - name: href
                 label: Donation URL
                 type: string
+          - name: volunteer
+            label: Mitmach-Formular
+            type: object
+            description: Texte des Mitmach-Pop-ups. Der Button erscheint nur, wenn unter "Mitmach-Formular (Versand)" ein Zugangsschlüssel eingetragen ist.
+            fields:
+              - name: buttonLabel
+                label: Button-Text
+                type: string
+              - name: dialogTitle
+                label: Pop-up Überschrift
+                type: string
+              - name: intro
+                label: Einleitung
+                type: text
+              - name: nameLabel
+                label: "Name: Feldname"
+                type: string
+              - name: nameHint
+                label: "Name: Hinweis"
+                type: string
+              - name: emailLabel
+                label: "E-Mail: Feldname"
+                type: string
+              - name: emailHint
+                label: "E-Mail: Hinweis"
+                type: string
+              - name: tasksLegend
+                label: "Tätigkeiten: Überschrift"
+                type: string
+              - name: tasksHint
+                label: "Tätigkeiten: Hinweis"
+                type: string
+              - name: tasksError
+                label: "Tätigkeiten: Fehlermeldung"
+                type: string
+              - name: tasks
+                label: Tätigkeiten (Auswahl)
+                type: string
+                list: true
+              - name: messageLabel
+                label: "Nachricht: Feldname"
+                type: string
+              - name: messageHint
+                label: "Nachricht: Hinweis"
+                type: string
+              - name: privacyNote
+                label: Datenschutz-Hinweis
+                type: text
+              - name: submitLabel
+                label: Absenden-Button
+                type: string
+              - name: sendingMessage
+                label: Meldung beim Senden
+                type: string
+              - name: successMessage
+                label: Erfolgsmeldung
+                type: text
+              - name: errorMessage
+                label: Fehlermeldung
+                type: text
+              - name: closeLabel
+                label: Schließen (für Screenreader)
+                type: string
+              - name: subject
+                label: Betreff der E-Mail an das Team
+                type: string
           - name: quickFacts
             label: Hero Quick Facts
             type: object
@@ -127,6 +193,10 @@ content:
               - name: text
                 label: Text
                 type: text
+              - name: volunteerButton
+                label: Mitmach-Button anzeigen
+                type: boolean
+                required: false
           - name: overview
             label: Program Overview
             type: object
@@ -366,3 +436,20 @@ content:
         label: Site content
         type: object
         fields: *site_fields
+  - name: volunteer_form
+    label: Mitmach-Formular (Versand)
+    type: file
+    path: src/_data/volunteerForm.json
+    format: json
+    fields:
+      - name: accessKey
+        label: Web3Forms Access Key
+        type: string
+        description: Zugangsschlüssel aus dem Web3Forms-Konto. Leer lassen, um den Mitmach-Button auszublenden.
+      - name: action
+        label: Formular-Adresse
+        type: string
+        description: Nur ändern, wenn ihr den Formular-Dienst wechselt.
+      - name: fromName
+        label: Absendername der E-Mails
+        type: string

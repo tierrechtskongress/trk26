@@ -7,15 +7,20 @@ layout: layouts/base.njk
 <div id="infos" class="anchor-section">
     {{ sectionDivider() }}
     {% set steps = site.congress.introScrolly %}
+    {% set volunteerLabel = site.congress.volunteer.buttonLabel if volunteerForm.accessKey else "" %}
     {{ scrolly(
         steps,
         [
             "/images/hero/intro/hero1.jpg" | url,
             "/images/hero/intro/hero2.jpg" | url,
             "/images/hero/intro/hero3.jpg" | url
-        ]
+        ],
+        volunteerLabel
     ) }}
 </div>
+{% if volunteerLabel %}
+{% include 'volunteer-dialog.njk' %}
+{% endif %}
 
 <div id="spenden" class="support-section anchor-section">
     {% include 'donate.njk' %}

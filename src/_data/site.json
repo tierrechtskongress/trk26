@@ -82,6 +82,40 @@
       "ctaLabel": "Zum Spendenaufruf",
       "href": ""
     },
+    "volunteer": {
+      "buttonLabel": "Jetzt mitmachen",
+      "dialogTitle": "Mitmachen beim Tierrechtskongress",
+      "intro": "Trag dich ein und kreuze an, wobei du Lust hast zu helfen. Wir melden uns per E-Mail bei dir.",
+      "nameLabel": "Name",
+      "nameHint": "Muss nicht dein bürgerlicher Name sein – ein Spitzname reicht.",
+      "emailLabel": "E-Mail-Adresse",
+      "emailHint": "Darüber antworten wir dir.",
+      "tasksLegend": "Wobei möchtest du helfen?",
+      "tasksHint": "Mehrfachauswahl möglich.",
+      "tasksError": "Bitte wähle mindestens eine Tätigkeit aus.",
+      "tasks": [
+        "Awareness",
+        "KüfA (Küche für alle)",
+        "Einlass",
+        "Auf- und Abbau",
+        "Technik (Ton, Licht, Stream)",
+        "Übersetzung und Verdolmetschung",
+        "Infotisch und Merch",
+        "Fotos und Social Media",
+        "Kinderbetreuung",
+        "Begleitung und Barrierefreiheit",
+        "Springer*in – wo gerade Hilfe gebraucht wird"
+      ],
+      "messageLabel": "Nachricht (optional)",
+      "messageHint": "Zum Beispiel, wann du Zeit hast oder was wir noch wissen sollten.",
+      "privacyNote": "Deine Angaben werden über den Formular-Dienst Web3Forms per E-Mail an uns weitergeleitet und nur für die Koordination der Helfer*innen genutzt.",
+      "submitLabel": "Absenden",
+      "sendingMessage": "Wird gesendet …",
+      "successMessage": "Danke! Deine Nachricht ist bei uns angekommen. Wir melden uns per E-Mail bei dir.",
+      "errorMessage": "Das hat leider nicht geklappt. Bitte versuch es später noch einmal oder schreib uns direkt eine E-Mail: tierrechtskongressleipzig [at] systemli [punkt] org",
+      "closeLabel": "Schließen",
+      "subject": "Mitmachen: neue Anmeldung über die Webseite"
+    },
     "quickFacts": [
       {
         "label": "Zeit",
@@ -126,7 +160,8 @@
       },
       {
         "heading": "Mach mit",
-        "text": "Der Kongress lebt von Menschen, die mit anpacken – beim Auf- und Abbau, am Einlass, bei Awareness, Technik oder Übersetzung. Egal ob für ein paar Stunden oder den ganzen Tag: Wenn du Lust hast mitzuhelfen, schreib uns einfach eine E-Mail."
+        "text": "Der Kongress lebt von Menschen, die mit anpacken – beim Auf- und Abbau, am Einlass, bei Awareness, Technik oder Übersetzung. Egal ob für ein paar Stunden oder den ganzen Tag: Wenn du Lust hast mitzuhelfen, melde dich bei uns!",
+        "volunteerButton": true
       }
     ],
     "overview": {
@@ -379,7 +414,6 @@
         "Organisiert wird er ehrenamtlich von einem Team aus Freiwilligen der Leipziger Tierrechtsszene.",
         "Wir wollen Raum für eine inhaltliche und kritische Auseinandersetzung mit der Arbeit für Tierbefreiung schaffen. Von Tierethik und Tierrecht über verschiedene Aktionsformen bis zu antispeziesistischer Bildungsarbeit. Der Kongress soll vernetzen, Austausch ermöglichen und gemeinsame Herausforderungen aktivistischer Praxis sichtbar machen."
       ],
-
       "team": [
         {
           "name": "Aira",
