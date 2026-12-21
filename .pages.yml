@@ -184,7 +184,7 @@ content:
               - name: topic
                 label: Topic
                 type: string
-              - name: workshops
+          - name: workshops
             label: Workshops
             type: object
             list: true
