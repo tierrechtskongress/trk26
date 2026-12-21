@@ -83,6 +83,55 @@
         "ctaLabel": "Call for Donations",
         "href": ""
       },
+      "volunteer": {
+        "buttonLabel": "Sign up to help",
+        "dialogTitle": "Help out at the Animal Rights Congress",
+        "intro": "Leave your details and tick what you'd like to help with. We'll get back to you by email.",
+        "nameLabel": "Name",
+        "nameHint": "Doesn't have to be your legal name – a nickname is fine.",
+        "emailLabel": "Email address",
+        "emailHint": "We'll reply to this address.",
+        "tasksLegend": "What would you like to help with?",
+        "tasksHint": "Choose as many as you like.",
+        "tasksError": "Please choose at least one activity.",
+        "tasks": [
+          "Awareness",
+          "Community kitchen (KüfA)",
+          "Admissions",
+          "Setup and teardown",
+          "Tech (sound, light, stream)",
+          "Translation and interpreting",
+          "Info desk and merch",
+          "Photos and social media",
+          "Childcare",
+          "Accompaniment and accessibility",
+          "Floater – wherever help is needed"
+        ],
+        "slotsLegend": "When are you available?",
+        "slotsHint": "The congress runs Saturday and Sunday from 10am to 7pm. Pick every time slot that works for you.",
+        "slotsError": "Please choose at least one time slot.",
+        "days": [
+          {
+            "label": "Saturday, 22 May",
+            "short": "Sat",
+            "slots": ["10am–12pm", "12–2pm", "2–4pm", "4–6pm", "6–7pm"]
+          },
+          {
+            "label": "Sunday, 23 May",
+            "short": "Sun",
+            "slots": ["10am–12pm", "12–2pm", "2–4pm", "4–6pm", "6–7pm"]
+          }
+        ],
+        "messageLabel": "Message (optional)",
+        "messageHint": "For example, anything else we should know.",
+        "privacyNote": "Your details are forwarded to us by email via the form service Web3Forms and are only used to coordinate volunteers.",
+        "submitLabel": "Send",
+        "sendingMessage": "Sending …",
+        "successMessage": "Thank you! Your message has reached us. We'll get back to you by email.",
+        "errorMessage": "Sorry, that didn't work. Please try again later or email us directly: tierrechtskongressleipzig [at] systemli [punkt] org",
+        "closeLabel": "Close",
+        "subject": "Volunteering: new sign-up via the website (EN)"
+      },
       "quickFacts": [
         {
           "label": "Time",
@@ -127,7 +176,8 @@
         },
         {
           "heading": "Get Involved",
-          "text": "The congress relies on people who pitch in – with setup and teardown, at the entrance, with awareness, technical support, or translation. Whether for a few hours or the whole day: if you'd like to help out, just send us an email."
+          "text": "The congress relies on people who pitch in – with setup and teardown, at the entrance, with awareness, technical support, or translation. Whether for a few hours or the whole day: if you'd like to help out, get in touch!",
+          "volunteerButton": true
         }
       ],
       "overview": {
@@ -267,7 +317,6 @@
         },
         {
           "day": "sonntag",
-
           "image": "/images/hero/speakers/strichperson.jpeg",
           "name": "tba",
           "session": "14:30",
@@ -375,7 +424,6 @@
           "It is organized on a volunteer basis by a team from Leipzig’s animal rights community.",
           "We aim to create a space for substantive and critical discussion about the work toward animal liberation—ranging from animal ethics and animal rights to various forms of activism and anti-speciesist educational work. The congress is designed to foster networking, facilitate exchange, and highlight the shared challenges of activist practice."
         ],
-
         "team": [
           {
             "name": "Aira",

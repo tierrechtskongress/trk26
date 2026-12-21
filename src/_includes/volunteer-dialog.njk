@@ -1,0 +1,79 @@
+{% set volunteer = site.congress.volunteer %}
+<dialog id="volunteer-dialog" class="volunteer-dialog" aria-labelledby="volunteer-dialog-title">
+    <div class="volunteer-dialog__header">
+        <h2 id="volunteer-dialog-title">{{ volunteer.dialogTitle | cmsInline | safe }}</h2>
+        <button type="button" class="volunteer-dialog__close" data-volunteer-close aria-label="{{ volunteer.closeLabel }}">
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+    </div>
+    <p class="volunteer-dialog__intro">{{ volunteer.intro | cmsInline | safe }}</p>
+
+    <form class="volunteer-form" action="{{ volunteerForm.action }}" method="post" data-volunteer-form data-sending="{{ volunteer.sendingMessage }}">
+        <input type="hidden" name="access_key" value="{{ volunteerForm.accessKey }}">
+        <input type="hidden" name="subject" value="{{ volunteer.subject }}">
+        <input type="hidden" name="from_name" value="{{ volunteerForm.fromName }}">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>
+
+        <div class="volunteer-field">
+            <label for="volunteer-name">{{ volunteer.nameLabel }}</label>
+            <input id="volunteer-name" name="name" type="text" autocomplete="nickname" required aria-describedby="volunteer-name-hint">
+            <p id="volunteer-name-hint" class="volunteer-hint">{{ volunteer.nameHint | cmsInline | safe }}</p>
+        </div>
+
+        <div class="volunteer-field">
+            <label for="volunteer-email">{{ volunteer.emailLabel }}</label>
+            <input id="volunteer-email" name="email" type="email" autocomplete="email" required aria-describedby="volunteer-email-hint">
+            <p id="volunteer-email-hint" class="volunteer-hint">{{ volunteer.emailHint | cmsInline | safe }}</p>
+        </div>
+
+        <fieldset class="volunteer-tasks" aria-describedby="volunteer-tasks-hint" data-required-group="tasks" data-error="{{ volunteer.tasksError }}">
+            <legend>{{ volunteer.tasksLegend }}</legend>
+            <p id="volunteer-tasks-hint" class="volunteer-hint">{{ volunteer.tasksHint | cmsInline | safe }}</p>
+            <div class="volunteer-tasks__grid">
+                {% for task in volunteer.tasks %}
+                <label class="volunteer-task">
+                    <input type="checkbox" name="tasks" value="{{ task }}">
+                    <span>{{ task }}</span>
+                </label>
+                {% endfor %}
+            </div>
+        </fieldset>
+
+        <fieldset class="volunteer-tasks volunteer-slots" aria-describedby="volunteer-slots-hint" data-required-group="slots" data-error="{{ volunteer.slotsError }}">
+            <legend>{{ volunteer.slotsLegend }}</legend>
+            <p id="volunteer-slots-hint" class="volunteer-hint">{{ volunteer.slotsHint | cmsInline | safe }}</p>
+            <div class="volunteer-slots__days">
+                {% for day in volunteer.days %}
+                <fieldset class="volunteer-slots__day">
+                    <legend>{{ day.label }}</legend>
+                    <div class="volunteer-slots__grid">
+                        {% for slot in day.slots %}
+                        <label class="volunteer-task volunteer-slot">
+                            <input type="checkbox" name="slots" value="{{ day.short }} {{ slot }}">
+                            <span>{{ slot }}</span>
+                        </label>
+                        {% endfor %}
+                    </div>
+                </fieldset>
+                {% endfor %}
+            </div>
+        </fieldset>
+
+        <div class="volunteer-field">
+            <label for="volunteer-message">{{ volunteer.messageLabel }}</label>
+            <textarea id="volunteer-message" name="message" rows="3" aria-describedby="volunteer-message-hint"></textarea>
+            <p id="volunteer-message-hint" class="volunteer-hint">{{ volunteer.messageHint | cmsInline | safe }}</p>
+        </div>
+
+        <p class="volunteer-privacy">{{ volunteer.privacyNote | cmsInline | safe }}</p>
+
+        <div class="volunteer-actions">
+            <button type="submit" class="volunteer-submit">{{ volunteer.submitLabel }}</button>
+        </div>
+    </form>
+
+    <p class="volunteer-status" role="status" aria-live="polite" tabindex="-1" data-volunteer-status></p>
+    <template data-volunteer-success>{{ volunteer.successMessage | cmsInline | safe }}</template>
+    <template data-volunteer-error>{{ volunteer.errorMessage | cmsInline | safe }}</template>
+</dialog>
+<script src="{{ '/assets/js/volunteer.js' | url }}" defer></script>
